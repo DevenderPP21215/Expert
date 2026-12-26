@@ -52,9 +52,9 @@ button,input{font:inherit}
 .hero-photo{width:52%;height:285px;overflow:hidden}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
 
-/* Four service cards */
+/* Service cards */
 .services{padding:16px 0 10px;background:#fff}
-.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .service-card{border:1px solid #e2e7ed;border-radius:12px;padding:11px;background:#fff;box-shadow:0 2px 8px #0000000c}
 .service-top{display:flex;gap:9px;align-items:center}
 .service-icon{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:27px;background:#eaf5ff}
@@ -84,26 +84,20 @@ button,input{font:inherit}
 .why-card .ico{font-size:20px;display:block;margin-bottom:4px}
 .why-card p{font-size:8px;line-height:1.25;color:#495969}
 
-/* Doctors + tests */
-.doctors-tests{display:grid;grid-template-columns:1.65fr 1fr;gap:14px;margin-top:14px}
+/* Doctors */
+.doctors{margin-top:14px}
 .panel{border:1px solid #e3e7eb;border-radius:10px;padding:10px}
 .panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .panel-head h2{font-size:14px;color:#174776}
 .panel-head a{font-size:9px;color:#0873bd}
 .doctor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .doctor{border:1px solid #e7eaee;border-radius:7px;overflow:hidden;text-align:center}
-.doctor img{width:100%;height:100px;object-fit:cover;background:#eee}
+.doctor img{width:100%;height:160px;object-fit:cover;background:#eee}
 .doctor h4{font-size:10px;margin:4px 2px 2px;color:#263f59}
 .doctor p{font-size:7px;color:#777;line-height:1.35;min-height:30px;padding:0 3px}
 .rating{font-size:8px;color:#e59d00}
 .price{font-size:9px;color:#333}
 .book{border:1px solid #1681c3;background:white;color:#0871b8;border-radius:3px;padding:4px 13px;font-size:8px;margin:5px 0 7px;cursor:pointer}
-.tests{width:100%;border-collapse:collapse}
-.tests tr{border-bottom:1px solid #eee}
-.tests td{padding:6px 2px;font-size:9px}
-.test-name{color:#3e4c5b}
-.test-price{font-weight:bold}
-.test-btn{font-size:8px;color:#086bb9;border:1px solid #0c78bf;background:#fff;border-radius:3px;padding:3px 8px}
 
 /* Blue numbers strip */
 .numbers{margin:13px 0;background:linear-gradient(90deg,#075bb1,#0b91ad);border-radius:8px;color:#fff;display:grid;grid-template-columns:repeat(4,1fr);padding:10px}
@@ -113,7 +107,7 @@ button,input{font:inherit}
 .number span{font-size:9px}
 
 /* Reviews */
-.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .review{border:1px solid #e4e8ec;border-radius:8px;padding:9px;display:flex;gap:9px}
 .review img{width:38px;height:38px;border-radius:50%;object-fit:cover}
 .review h4{font-size:9px;color:#30485e}
@@ -150,9 +144,7 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
 @media(max-width:900px){
 .nav-links{gap:13px}
 .hero h1{font-size:31px}
-.service-grid{grid-template-columns:repeat(2,1fr)}
 .why-grid{grid-template-columns:repeat(3,1fr)}
-.doctors-tests{grid-template-columns:1fr}
 }
 @media(max-width:680px){
 .top-left{display:none}
@@ -173,6 +165,7 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
 .search-box{display:block}
 .stats{margin-top:12px}
 .doctor-grid{grid-template-columns:repeat(2,1fr)}
+.review-grid{grid-template-columns:1fr}
 .footer-grid{grid-template-columns:1fr 1fr}
 .cta{grid-template-columns:1fr}
 .cta-item{border-right:0;border-bottom:1px solid #ffffff40;padding:6px}
@@ -180,7 +173,6 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
 }
 @media(max-width:430px){
 .service-grid,.why-grid{grid-template-columns:1fr}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .footer-grid{grid-template-columns:1fr}
 .hero-buttons{flex-direction:column}
 .hero-buttons .btn{width:100%}
@@ -217,7 +209,6 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
       <a href="#doctors">Doctor Appointment</a>
       <a href="#services">Surgery Care</a>
       <a href="#services">Nursing Care</a>
-      <a href="#tests">Lab Tests</a>
       <a href="#packages">Health Packages</a>
       <a href="#about">About Us</a>
       <a href="#contact">Contact Us</a>
@@ -231,10 +222,10 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
   <div class="container hero-inner">
     <div class="hero-copy">
       <h1>All Healthcare Services<br>in One Place</h1>
-      <p><b>Doctor Appointment, Surgery, Nursing Care,<br>Lab Tests</b> – Sab kuch ek hi jagah.</p>
+      <p><b>Doctor Appointment, Surgery, Nursing Care</b><br>– Sab kuch ek hi jagah.</p>
       <div class="trust">
         <span>🛡️ Verified Doctors & Nurses</span>
-        <span>🏥 Trusted Hospitals & Labs</span>
+        <span>🏥 Trusted Hospitals</span>
         <span>🔒 Secure & Easy Booking</span>
         <span>◷ 24/7 Support</span>
       </div>
@@ -279,28 +270,18 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
     <button class="btn" style="background:#ef8200;color:#fff" onclick="openModal('Nursing Care')">Book Nursing Care →</button>
   </div>
 
-  <div class="service-card">
-    <div class="service-top">
-      <div class="service-icon">🧪</div>
-      <div><h3>4. Lab Tests /<br>Diagnostics</h3><p>Book lab tests with home sample collection.</p></div>
-    </div>
-    <ul><li>Wide Range of Tests</li><li>Home Collection</li><li>Accurate Reports</li><li>Trusted Labs</li></ul>
-    <button class="btn" style="background:#7642bd;color:#fff" onclick="scrollToTests()">Book Lab Test →</button>
-  </div>
-
 </div>
 </section>
 
 <section class="search-area">
 <div class="container search-box">
   <form class="search-form" onsubmit="searchSite(event)">
-    <input id="searchInput" type="text" placeholder="Search by speciality, doctor name, test, service...">
+    <input id="searchInput" type="text" placeholder="Search by speciality, doctor name, service...">
     <button type="submit">🔍 Search</button>
   </form>
   <div class="stats">
     <div class="stat"><div class="stat-icon">♙</div><div><strong>1000+</strong><span>Doctors</span></div></div>
     <div class="stat"><div class="stat-icon">♧</div><div><strong>500+</strong><span>Nurses</span></div></div>
-    <div class="stat"><div class="stat-icon">⚗</div><div><strong>200+</strong><span>Lab Tests</span></div></div>
     <div class="stat"><div class="stat-icon">♙</div><div><strong>50+</strong><span>Hospitals</span></div></div>
   </div>
 </div>
@@ -310,7 +291,7 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
 <h2 class="section-title">Why Choose Expert Health Care?</h2>
 <div class="why-grid">
   <div class="why-card"><span class="ico">🛡️</span><p>Verified & Experienced<br>Doctors & Nurses</p></div>
-  <div class="why-card"><span class="ico">🏥</span><p>Trusted Hospitals<br>& Labs</p></div>
+  <div class="why-card"><span class="ico">🏥</span><p>Trusted<br>Hospitals</p></div>
   <div class="why-card"><span class="ico">◷</span><p>Easy &<br>Fast Booking</p></div>
   <div class="why-card"><span class="ico">🔐</span><p>Secure Payments<br>& Data</p></div>
   <div class="why-card"><span class="ico">🎧</span><p>24/7 Customer<br>Support</p></div>
@@ -318,7 +299,7 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
 </div>
 </section>
 
-<section class="container doctors-tests" id="doctors">
+<section class="container doctors" id="doctors">
   <div class="panel">
     <div class="panel-head"><h2>Top Doctors</h2><a href="#" onclick="showToast('Showing all doctors');return false">View All →</a></div>
     <div class="doctor-grid">
@@ -353,18 +334,6 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
 
     </div>
   </div>
-
-  <div class="panel" id="tests">
-    <div class="panel-head"><h2>Popular Lab Tests</h2><a href="#" onclick="showToast('Showing all tests');return false">View All →</a></div>
-    <table class="tests">
-      <tr><td class="test-name">🩸 Complete Blood Count (CBC)</td><td class="test-price">₹399</td><td><button class="test-btn" onclick="openModal('CBC Test')">Book</button></td></tr>
-      <tr><td class="test-name">🧪 Liver Function Test (LFT)</td><td class="test-price">₹599</td><td><button class="test-btn" onclick="openModal('LFT Test')">Book</button></td></tr>
-      <tr><td class="test-name">🧫 Kidney Function Test (KFT)</td><td class="test-price">₹599</td><td><button class="test-btn" onclick="openModal('KFT Test')">Book</button></td></tr>
-      <tr><td class="test-name">🩸 Thyroid Profile (T3, T4, TSH)</td><td class="test-price">₹699</td><td><button class="test-btn" onclick="openModal('Thyroid Test')">Book</button></td></tr>
-      <tr><td class="test-name">🩸 HbA1c (Diabetes Test)</td><td class="test-price">₹499</td><td><button class="test-btn" onclick="openModal('HbA1c Test')">Book</button></td></tr>
-    </table>
-    <div style="text-align:center;margin-top:10px"><a href="#tests" style="font-size:10px;color:#0871b8">View All Tests & Packages →</a></div>
-  </div>
 </section>
 
 <section class="container">
@@ -372,7 +341,7 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
     <div class="number"><strong>10,000+</strong><span>Happy Patients</span></div>
     <div class="number"><strong>1000+</strong><span>Doctors</span></div>
     <div class="number"><strong>500+</strong><span>Nurses</span></div>
-    <div class="number"><strong>200+</strong><span>Partner Labs & Hospitals</span></div>
+    <div class="number"><strong>200+</strong><span>Partner Hospitals</span></div>
   </div>
 </section>
 
@@ -381,7 +350,6 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
 <div class="review-grid">
   <div class="review"><img src="https://randomuser.me/api/portraits/men/41.jpg" alt=""><div><h4>Rajesh Kumar</h4><p>★★★★★<br>Very good experience. Doctor se baat karke bahut satisfaction mila. Staff bhi helpful tha.</p></div></div>
   <div class="review"><img src="https://randomuser.me/api/portraits/women/65.jpg" alt=""><div><h4>Priya Sharma</h4><p>★★★★★<br>Home nursing service bahut acchi hai. Nurse time par aayi aur proper care diya.</p></div></div>
-  <div class="review"><img src="https://randomuser.me/api/portraits/men/45.jpg" alt=""><div><h4>Anil Verma</h4><p>★★★★★<br>Lab test ke liye home collection service bahut convenient hai.</p></div></div>
 </div>
 </section>
 
@@ -402,9 +370,9 @@ footer{background:#f7fafc;margin-top:0;border-top:1px solid #e4e8ec;padding:15px
       <div class="logo-mark" style="transform:scale(.7);transform-origin:left"></div>
       <div class="logo-text"><strong style="font-size:16px">EXPERT</strong><span>HEALTH CARE</span></div>
     </div>
-    <p>Expert Health Care is your trusted partner for Doctor Consultation, Surgery, Nursing Care & Lab Tests – all in one place.</p>
+    <p>Expert Health Care is your trusted partner for Doctor Consultation, Surgery & Nursing Care – all in one place.</p>
   </div>
-  <div class="footer"><div class="footer-title">Quick Links</div><a href="#home">Home</a><a href="#doctors">Doctor Appointment</a><a href="#services">Surgery Care</a><a href="#services">Nursing Care</a><a href="#tests">Lab Tests</a><a href="#packages">Health Packages</a></div>
+  <div class="footer"><div class="footer-title">Quick Links</div><a href="#home">Home</a><a href="#doctors">Doctor Appointment</a><a href="#services">Surgery Care</a><a href="#services">Nursing Care</a><a href="#packages">Health Packages</a></div>
   <div class="footer"><div class="footer-title">Company</div><a href="#about">About Us</a><a href="#">How It Works</a><a href="#">Our Partners</a><a href="#">Careers</a><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a></div>
   <div class="footer"><div class="footer-title">Support</div><a href="#">Help Center</a><a href="#contact">Contact Us</a><a href="#">Refund Policy</a><a href="#">Cancellation Policy</a><a href="#">FAQs</a><br><div class="footer-title">Contact Us</div><a href="tel:8595790610">☎ 85957 09610</a><a href="mailto:support@experthomecare.in">✉ support@experthomecare.in</a><p>📍 Delhi, India</p><div class="social"><a href="#">f</a><a href="#">◎</a><a href="#">▶</a><a href="#">in</a></div></div>
 </div>
@@ -483,10 +451,6 @@ function showToast(message){
   t.textContent=message;
   t.classList.add('show');
   setTimeout(()=>t.classList.remove('show'),2800);
-}
-
-function scrollToTests(){
-  document.getElementById('tests').scrollIntoView({behavior:'smooth'});
 }
 
 function searchSite(e){
